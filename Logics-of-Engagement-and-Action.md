@@ -1,4 +1,5 @@
 ![Multifaceted Engagement in Social Change](http://commonsabundance.net/wp-content/uploads/2015/08/Why-what-how.jpg)
+*The WHO, the identity, the individuated 'whole' agent is in the center.*
 
 ![Engagement and action logics: how people see change](http://commonsabundance.net/wp-content/uploads/2015/08/Engagement-logics.jpg)
 
